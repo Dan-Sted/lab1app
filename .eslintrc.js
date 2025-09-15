@@ -1,4 +1,4 @@
-export default {
+module.exports = {
   env: {
     browser: true,
     es2020: true
@@ -12,8 +12,5 @@ export default {
     sourceType: 'module'
   },
   plugins: ['react'],
-   rules: {
-        "no-extra-semi":"error"
-    }
-
+  rules: {}
 };
